@@ -1,0 +1,10 @@
+{
+  "pages": [
+    "index",
+    "---Getting Started---",
+    "installation",
+    "authentication",
+    "database",
+    "---Development---"
+  ]
+}
